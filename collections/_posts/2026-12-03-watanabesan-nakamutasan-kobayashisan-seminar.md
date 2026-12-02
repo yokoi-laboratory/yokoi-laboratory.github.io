@@ -27,8 +27,8 @@ header:
 : 渡邉大師さん（京大）、中牟田旭さん（京大）、小林秀太さん（京大）
 
 📝 プログラム
-: - 13:00 開場
-  - 13:25–13:30 「主旨・会場案内」by 横井祥
+: - {: .program-muted} 13:00 開場
+  - {: .program-muted} 13:25–13:30 横井祥：主旨説明・会場案内
   - 13:30–14:30 渡邉大師「深層線形ネットワークで探る学習ダイナミクスの深さ依存性」
     - 概要：深層線形ネットワークは、表現される写像は線形のままであるが、各層の重みに関する最適化問題は非凸となるモデルである。関数の表現能力とは独立に深さが学習に及ぼす影響を調べられることから、深層学習モデルの学習ダイナミクスを理解するための数理モデルとして広く研究されてきた。本発表では、まず深層線形ネットワークの古典的な解析を通して、異なるパターンが段階的に獲得される仕組みと、その深層学習への示唆を紹介する。続いて、べき則的なスペクトル構造をもつタスクを対象に学習時間に対する損失の減衰を解析し、タスクの難しさによっては、その減衰を特徴づけるスケーリング指数が深さに依存して改善されることを示した発表者の最近の研究を紹介する。
   - 14:30–15:00 休憩・議論
@@ -64,8 +64,8 @@ header:
 : All talks will be given in Japanese.
 
 📝 Program
-: - 13:00 Doors open
-  - 13:25–13:30 Sho Yokoi: “Opening remarks and venue information”
+: - {: .program-muted} 13:00 Doors open
+  - {: .program-muted} 13:25–13:30 Sho Yokoi: Opening remarks and venue information
   - 13:30–14:30 Taishi Watanabe: “Depth Dependence of Learning Dynamics: Insights from Deep Linear Networks”
   - 14:30–15:00 Break & Discussion
   - 15:00–16:00 Asahi Nakamuta: “Learning reshapes power-law anisotropy in internal representations”
