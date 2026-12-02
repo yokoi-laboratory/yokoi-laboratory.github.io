@@ -7,6 +7,7 @@
 //       - Abstract (a nested list becomes the folded content)
 //     - 14:30–15:00 Break (no nested list, starts with a NON_TALK_WORDS word: a muted row)
 //     - 15:00–16:00 Speaker (no nested list otherwise: a plain row without the fold marker)
+//     - {: .program-muted} 16:00–16:05 Host: Closing remarks (no nested list, kramdown class MUTED_CLASS: a muted row)
 //
 // In a definition list the term is the label instead:
 //
@@ -28,6 +29,9 @@
     "休憩", "昼休み", "昼食", "開会", "閉会", "受付", "懇親会",
     "break", "lunch", "coffee", "tea", "opening", "closing", "registration", "reception"
   ];
+  // a row without an abstract is also muted when its item carries this class, set in Markdown with a kramdown IAL right
+  // after the list marker ("- {: .program-muted} 13:25–13:30 ..."); for rows the words above cannot catch
+  var MUTED_CLASS = "program-muted";
   var NON_TALK_PATTERN = new RegExp(
     "^\\s*(?:" +
       NON_TALK_WORDS.map(function (word) {
@@ -242,7 +246,8 @@
         details.appendChild(buildAbstract(nested));
         program.appendChild(details);
       } else {
-        var isBreak = NON_TALK_PATTERN.test(headText(li).slice(parseTime(li).length));
+        var isBreak =
+          li.classList.contains(MUTED_CLASS) || NON_TALK_PATTERN.test(headText(li).slice(parseTime(li).length));
         var row = buildRow(li, "div");
         row.className += " program__row--plain";
         if (isBreak) row.className += " program__row--break";
