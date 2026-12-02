@@ -18,7 +18,7 @@ header:
 
 {: .event-info}
 📅 日時
-: 2026年12月3日（木）13:30〜17:30
+: 2026年12月3日（木）13:00〜18:00
 
 📍 場所
 : 国立国語研究所 @立川 <https://www.ninjal.ac.jp/utility/access/>
@@ -52,7 +52,7 @@ header:
 
 {: .event-info}
 📅 Date and Time
-: Thursday, December 3, 2026, 13:30–17:30
+: Thursday, December 3, 2026, 13:00–18:00
 
 📍 Venue
 : National Institute for Japanese Language and Linguistics (NINJAL), Tachikawa <https://www.ninjal.ac.jp/utility/access/>
