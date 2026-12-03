@@ -293,6 +293,12 @@ var store = [{
         "url": "/members/masahiro_kazama/",
         "teaser": null
       },{
+        "title": "Misaki_tamagawa",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/members/misaki_tamagawa/",
+        "teaser": null
+      },{
         "title": "Ryo_karakida",
         "excerpt":" ","categories": [],
         "tags": [],
