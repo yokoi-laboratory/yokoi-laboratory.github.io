@@ -347,6 +347,12 @@ var store = [{
         "url": "/members/yuji_yamamoto/",
         "teaser": null
       },{
+        "title": "Yukino_sato",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/members/yukino_sato/",
+        "teaser": null
+      },{
         "title": "研究室のウェブサイトが立ち上がりました",
         "excerpt":"2025年4月に始動した横井研究室 @ 国語研のウェブサイトが立ち上がりました．  立ち上げに際して発生した技術的問題については，博士課程の鴨田さん・山本さんがそのほとんどをさらりと解決してくださいました，ありがとうございます！（横井）  ","categories": ["Blog"],
         "tags": [],
