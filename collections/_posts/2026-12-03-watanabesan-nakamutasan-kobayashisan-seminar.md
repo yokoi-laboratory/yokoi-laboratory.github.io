@@ -44,7 +44,7 @@ header:
 
 参加方法
 : ご参加いただける方は、以下のフォームよりご登録をお願いいたします。**要参加申込**。  
-  <https://forms.gle/af9YJH5hdgMhvoTx9>
+  ~~<https://forms.gle/af9YJH5hdgMhvoTx9>~~
 
 ---
 
@@ -76,4 +76,13 @@ header:
 
 How to Attend
 : Those wishing to attend are kindly requested to register using the form below. Registration is Required.    
-  <https://forms.gle/af9YJH5hdgMhvoTx9>
+  ~~<https://forms.gle/af9YJH5hdgMhvoTx9>~~　　
+<br>
+<br>
+### 開催当日セミナーの様子
+<div style="display: flex; gap: 4px;">
+  <img src="https://gyazo.com/e3e5fd766a55a474d59f20d78e772754.jpg" style="width: 33%;">
+  <img src="https://gyazo.com/18e8c74791a87282db2e8f4191e628a9.jpg" style="width: 33%;">
+  <img src="https://gyazo.com/ad4c6f5bee3b82c3865a206ac3aca9c9.jpg" style="width: 33%;">
+</div>
+
