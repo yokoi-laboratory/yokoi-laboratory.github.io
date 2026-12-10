@@ -79,7 +79,7 @@ How to Attend
   ~~<https://forms.gle/af9YJH5hdgMhvoTx9>~~　　
 <br>
 <br>
-### 開催当日セミナーの様子
+<h3 align="left">開催当日セミナーの様子</h3>
 <div style="display: flex; gap: 4px;">
   <img src="https://gyazo.com/e3e5fd766a55a474d59f20d78e772754.jpg" style="width: 33%;">
   <img src="https://gyazo.com/18e8c74791a87282db2e8f4191e628a9.jpg" style="width: 33%;">
