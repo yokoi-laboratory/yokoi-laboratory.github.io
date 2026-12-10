@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://yokoi-lab.net/feed.xml" rel="self" type="application/atom+xml" /><link href="https://yokoi-lab.net/" rel="alternate" type="text/html" /><updated>2026-12-10T08:07:24+00:00</updated><id>https://yokoi-lab.net/feed.xml</id><title type="html">Yokoi Lab @ NINJAL</title><subtitle>Yokoi Lab @ NINJAL, Tokyo, Japan / 横井研究室 @ 国立国語研究所</subtitle><author><name>Yokoi Lab</name></author><entry><title type="html">12月3日(木) 国語研数理セミナー #4：学習ダイナミクスへの物理学的アプローチNINJAL Mathematical Sciences Seminar #4: Physics-Inspired Approaches to Learning Dynamics</title><link href="https://yokoi-lab.net/posts/watanabesan-nakamutasan-kobayashisan-seminar/" rel="alternate" type="text/html" title="12月3日(木) 国語研数理セミナー #4：学習ダイナミクスへの物理学的アプローチNINJAL Mathematical Sciences Seminar #4: Physics-Inspired Approaches to Learning Dynamics" /><published>2026-12-03T00:00:00+00:00</published><updated>2026-12-03T00:00:00+00:00</updated><id>https://yokoi-lab.net/posts/watanabesan-nakamutasan-kobayashisan-seminar</id><content type="html" xml:base="https://yokoi-lab.net/posts/watanabesan-nakamutasan-kobayashisan-seminar/"><![CDATA[<p><em><a href="#english">English follows below.</a></em></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://yokoi-lab.net/feed.xml" rel="self" type="application/atom+xml" /><link href="https://yokoi-lab.net/" rel="alternate" type="text/html" /><updated>2026-12-10T23:49:48+00:00</updated><id>https://yokoi-lab.net/feed.xml</id><title type="html">Yokoi Lab @ NINJAL</title><subtitle>Yokoi Lab @ NINJAL, Tokyo, Japan / 横井研究室 @ 国立国語研究所</subtitle><author><name>Yokoi Lab</name></author><entry><title type="html">12月3日(木) 国語研数理セミナー #4：学習ダイナミクスへの物理学的アプローチNINJAL Mathematical Sciences Seminar #4: Physics-Inspired Approaches to Learning Dynamics</title><link href="https://yokoi-lab.net/posts/watanabesan-nakamutasan-kobayashisan-seminar/" rel="alternate" type="text/html" title="12月3日(木) 国語研数理セミナー #4：学習ダイナミクスへの物理学的アプローチNINJAL Mathematical Sciences Seminar #4: Physics-Inspired Approaches to Learning Dynamics" /><published>2026-12-03T00:00:00+00:00</published><updated>2026-12-03T00:00:00+00:00</updated><id>https://yokoi-lab.net/posts/watanabesan-nakamutasan-kobayashisan-seminar</id><content type="html" xml:base="https://yokoi-lab.net/posts/watanabesan-nakamutasan-kobayashisan-seminar/"><![CDATA[<p><em><a href="#english">English follows below.</a></em></p>
 
 <h2 id="学習ダイナミクスへの物理学的アプローチ深層学習の理解に向けて">学習ダイナミクスへの物理学的アプローチ：深層学習の理解に向けて</h2>
 <p>2026年12月3日（木）に国立国語研究所 @ 立川にて「学習ダイナミクスへの物理学的アプローチ：深層学習の理解に向けて」というセミナーを開催します。
@@ -80,10 +80,12 @@
 <br /></dd>
 </dl>
 <h3 align="left">開催当日セミナーの様子</h3>
-<div style="display: flex; gap: 4px;">
-  <img src="https://gyazo.com/e3e5fd766a55a474d59f20d78e772754.jpg" style="width: 33%;" />
-  <img src="https://gyazo.com/18e8c74791a87282db2e8f4191e628a9.jpg" style="width: 33%;" />
-  <img src="https://gyazo.com/ad4c6f5bee3b82c3865a206ac3aca9c9.jpg" style="width: 33%;" />
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+  <img src="https://gyazo.com/e3e5fd766a55a474d59f20d78e772754.jpg" style="flex: 0 0 49%; width: 49%;" />
+  <img src="https://gyazo.com/18e8c74791a87282db2e8f4191e628a9.jpg" style="flex: 0 0 49%; width: 49%;" />
+  <img src="https://gyazo.com/ad4c6f5bee3b82c3865a206ac3aca9c9.jpg" style="flex: 0 0 49%; width: 49%;" />
+  <img src="https://gyazo.com/7320e2b5ec30e8150836d7581d015d1f.jpg" style="flex: 0 0 49%; width: 49%;" />
 </div>]]></content><author><name>Yokoi Lab</name></author><category term="Talk" /><summary type="html"><![CDATA[2026年12月3日(木)に国語研 @ 立川にて国語研数理セミナー #4「学習ダイナミクスへの物理学的アプローチ」を開催します。京大の渡邉大師さん、中牟田旭さん、小林秀太さんにご講演いただきます。]]></summary></entry><entry><title type="html">EACL 2027 採択</title><link href="https://yokoi-lab.net/posts/eacl2027-publications/" rel="alternate" type="text/html" title="EACL 2027 採択" /><published>2026-11-13T00:00:00+00:00</published><updated>2026-11-13T00:00:00+00:00</updated><id>https://yokoi-lab.net/posts/eacl2027-publications</id><content type="html" xml:base="https://yokoi-lab.net/posts/eacl2027-publications/"><![CDATA[<p>自然言語処理の国際会議 <a href="https://2027.eacl.org/">The 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)</a> の本会議に1件、Findings に1件、計2件の本研究室のメンバーが関わる論文が採択されました。</p>
 
 <div>
