@@ -80,9 +80,10 @@ How to Attend
 <br>
 <br>
 <h3 align="left">開催当日セミナーの様子</h3>
-<div style="display: flex; gap: 4px;">
-  <img src="https://gyazo.com/e3e5fd766a55a474d59f20d78e772754.jpg" style="width: 33%;">
-  <img src="https://gyazo.com/18e8c74791a87282db2e8f4191e628a9.jpg" style="width: 33%;">
-  <img src="https://gyazo.com/ad4c6f5bee3b82c3865a206ac3aca9c9.jpg" style="width: 33%;">
-</div>
 
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+  <img src="https://gyazo.com/e3e5fd766a55a474d59f20d78e772754.jpg" style="flex: 0 0 49%; width: 49%;">
+  <img src="https://gyazo.com/18e8c74791a87282db2e8f4191e628a9.jpg" style="flex: 0 0 49%; width: 49%;">
+  <img src="https://gyazo.com/ad4c6f5bee3b82c3865a206ac3aca9c9.jpg" style="flex: 0 0 49%; width: 49%;">
+  <img src="https://gyazo.com/7320e2b5ec30e8150836d7581d015d1f.jpg" style="flex: 0 0 49%; width: 49%;">
+</div>
