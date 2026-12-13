@@ -2,14 +2,14 @@
 layout: splash
 title: "ICML 2026 Gold Reviewer に選出"
 category: News
-excerpt: "横井先生が、ICML 2026 の Gold Reviewer に選出されました。"
+excerpt: "本研究室のメンバーが、ICML 2026 の Gold Reviewer に選出されました。"
 header:
   show_overlay_excerpt: false
   show_date: true
   overlay_color: "#404040"
 ---
 
-横井先生が、[International Conference on Machine Learning (ICML) 2026](https://icml.cc/Conferences/2026) における査読活動に対して、Gold Reviewer に選出されました。
+本研究室のメンバーが、[International Conference on Machine Learning (ICML) 2026](https://icml.cc/Conferences/2026) における査読活動に対して、Gold Reviewer に選出されました。
 
 {% assign icml2026_awards = site.awards
     | where: "slug", "icml-gold-reviewer-yokoi" %}
