@@ -179,6 +179,12 @@ var store = [{
         "url": "/internationalConferences/202504-iclr-shing/",
         "teaser": null
       },{
+        "title": "Quantifying Lexical Semantic Shift via Unbalanced Optimal Transport",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/internationalConferences/202507-acl-kishino/",
+        "teaser": null
+      },{
         "title": "On Entity Identification in Language Models",
         "excerpt":" ","categories": [],
         "tags": [],
