@@ -88,7 +88,7 @@ excerpt: ""
         {% include documents-collection.html entries=posts type=entries_layout %}
       </div>
       {% if site.posts.size > site.pagination.per_page %}
-        <a href="/posts/" class="btn btn--primary">See all</a>
+        <a href="{{ '/posts/' | relative_url }}" class="btn btn--primary">See all</a>
       {% endif %}
     </div>
 
@@ -100,7 +100,7 @@ excerpt: ""
         {% include documents-collection.html entries=news_filtered type=entries_layout %}
       </div>
       {% if news.size > site.pagination.per_page %}
-        <a href="/news/" class="btn btn--primary">See all</a>
+        <a href="{{ '/news/' | relative_url }}" class="btn btn--primary">See all</a>
       {% endif %}
     </div>
     <div style="display:none;">
@@ -112,7 +112,7 @@ excerpt: ""
       </div>
 
       {% if talks.size > site.pagination.per_page %}
-        <a href="/talks/" class="btn btn--primary">See all</a>
+        <a href="{{ '/talks/' | relative_url }}" class="btn btn--primary">See all</a>
       {% endif %}
     </div>
     <div style="display:none;">
@@ -124,7 +124,7 @@ excerpt: ""
       </div>
 
       {% if blogs.size > site.pagination.per_page %}
-        <a href="/blog/" class="btn btn--primary">See all</a>
+        <a href="{{ '/blog/' | relative_url }}" class="btn btn--primary">See all</a>
       {% endif %}
 
     </div>
