@@ -26,4 +26,4 @@ header:
 
 </div>
 
--> [Publications](/publications/#domestic-conferences)
+-> [Publications]({{ '/publications/#domestic-conferences' | relative_url }})

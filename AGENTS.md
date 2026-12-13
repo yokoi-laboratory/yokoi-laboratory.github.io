@@ -15,6 +15,14 @@
 - 本番: `main` への push で `.github/workflows/build.yml` がビルドし、https://yokoi-lab.net/ に公開される。
 - PR プレビュー: `.github/workflows/preview.yaml` が PR ごとにビルドし、`https://yokoi-laboratory.github.io/preview/pr-<PR 番号>/` を PR にコメントする。この URL は `https://yokoi-lab.net/preview/pr-<PR 番号>/` にリダイレクトされる。
 
+## サイト内リンクの書き方
+
+- サイト内のページへのリンクは `/` から直書きせず、`relative_url` フィルタを通す。
+  - Markdown: `[Members]({{ '/members/' | relative_url }})`
+  - HTML: `<a href="{{ '/news/' | relative_url }}">`
+- 理由: PR プレビューは `--baseurl /preview/pr-<PR 番号>` でビルドされる。`/members/` と直書きすると baseurl が付かず、プレビューから本番（https://yokoi-lab.net/members/）に飛んでしまう。本番は baseurl が空なので、どちらの書き方でも本番での見た目は同じで、プレビューでしか気づけない。
+- レビューでは、追加・変更されたリンクに `](/…)` や `href="/…"` の直書きが無いかを確かめる。`_data/navigation.yml` の `url:` はテーマが `relative_url` を通すので、直書きのままでよい。
+
 ## スタイル（SCSS）を変更するとき
 
 - **本番の Sass は古い Ruby Sass 3.x**（`github-pages` 232 → `jekyll-sass-converter` 1.5.2 → `sass ~> 3.4`）。新しい Sass でしか通らない書き方は使わない。

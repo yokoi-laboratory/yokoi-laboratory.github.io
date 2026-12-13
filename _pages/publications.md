@@ -13,7 +13,7 @@ header:
 載せられていない研究成果が色々ある不完全なリストですが，暫定的に公開します (2025-11)．  
 
 研究内容についての質問があれば，著者や発表者まで気軽にご連絡ください．  
-ラボメンバーの連絡先はこちらを参照ください：[ラボメンバー一覧 (Members)](/members/)
+ラボメンバーの連絡先はこちらを参照ください：[ラボメンバー一覧 (Members)]({{ '/members/' | relative_url }})
 
 <nav class="publications-nav" aria-label="研究成果のセクション">
   <a href="#international-conferences">International Conferences</a>
