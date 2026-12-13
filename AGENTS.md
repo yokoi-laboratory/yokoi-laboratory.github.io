@@ -15,6 +15,18 @@
 - 本番: `main` への push で `.github/workflows/build.yml` がビルドし、https://yokoi-lab.net/ に公開される。
 - PR プレビュー: `.github/workflows/preview.yaml` が PR ごとにビルドし、`https://yokoi-laboratory.github.io/preview/pr-<PR 番号>/` を PR にコメントする。この URL は `https://yokoi-lab.net/preview/pr-<PR 番号>/` にリダイレクトされる。
 
+## サイト内リンクの書き方
+
+- サイト内のページ・画像などへのリンク（`href`・`src`・Markdown のリンク）は `/` から直書きせず、`relative_url` フィルタを通す。
+  - Markdown: `[Members]({{ '/members/' | relative_url }})`
+  - HTML: `<a href="{{ '/news/' | relative_url }}">`
+- 理由: PR プレビューは `--baseurl /preview/pr-<PR 番号>` でビルドされるので、直書きのリンクはプレビューから本番（https://yokoi-lab.net/…）に飛ぶ。本番では差が出ないため、プレビューでしか気づけない。
+- テーマ・プラグインが変換する値は直書きのままでよい（二重に包まない）: `_data/navigation.yml` の `url:`、`_config.yml` の `logo`、front matter の `header.overlay_image`・`redirect_to`。
+- レビューでは、追加・変更された行に直書きが無いかを確かめる。
+  ```bash
+  git diff main... -- '*.md' '*.html' | grep -nE '^\+.*(\]\(/[^/]|(href|src)="/[^/])'
+  ```
+
 ## スタイル（SCSS）を変更するとき
 
 - **本番の Sass は古い Ruby Sass 3.x**（`github-pages` 232 → `jekyll-sass-converter` 1.5.2 → `sass ~> 3.4`）。新しい Sass でしか通らない書き方は使わない。

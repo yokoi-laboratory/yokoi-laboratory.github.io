@@ -22,4 +22,4 @@ header:
   </ul>
 </div>
 
--> [Publications](/publications/#awards)
+-> [Publications]({{ '/publications/#awards' | relative_url }})
