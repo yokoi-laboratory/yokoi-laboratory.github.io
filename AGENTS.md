@@ -17,11 +17,15 @@
 
 ## サイト内リンクの書き方
 
-- サイト内のページへのリンクは `/` から直書きせず、`relative_url` フィルタを通す。
+- サイト内のページ・画像などへのリンク（`href`・`src`・Markdown のリンク）は `/` から直書きせず、`relative_url` フィルタを通す。
   - Markdown: `[Members]({{ '/members/' | relative_url }})`
   - HTML: `<a href="{{ '/news/' | relative_url }}">`
-- 理由: PR プレビューは `--baseurl /preview/pr-<PR 番号>` でビルドされる。`/members/` と直書きすると baseurl が付かず、プレビューから本番（https://yokoi-lab.net/members/）に飛んでしまう。本番は baseurl が空なので、どちらの書き方でも本番での見た目は同じで、プレビューでしか気づけない。
-- レビューでは、追加・変更されたリンクに `](/…)` や `href="/…"` の直書きが無いかを確かめる。`_data/navigation.yml` の `url:` はテーマが `relative_url` を通すので、直書きのままでよい。
+- 理由: PR プレビューは `--baseurl /preview/pr-<PR 番号>` でビルドされるので、直書きのリンクはプレビューから本番（https://yokoi-lab.net/…）に飛ぶ。本番では差が出ないため、プレビューでしか気づけない。
+- テーマ・プラグインが変換する値は直書きのままでよい（二重に包まない）: `_data/navigation.yml` の `url:`、`_config.yml` の `logo`、front matter の `header.overlay_image`・`redirect_to`。
+- レビューでは、追加・変更された行に直書きが無いかを確かめる。
+  ```bash
+  git diff main... -- '*.md' '*.html' | grep -nE '^\+.*(\]\(/[^/]|(href|src)="/[^/])'
+  ```
 
 ## スタイル（SCSS）を変更するとき
 
