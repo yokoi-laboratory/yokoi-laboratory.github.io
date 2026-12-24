@@ -18,7 +18,13 @@ presentation:
       url: "https://anlp.jp/nlp2025/"
     venue: "長崎"
     year_month: 2025年3月
+awards:
+  - name: "言語処理学会第31回年次大会 委員特別賞"
+    year_month: "2025年3月"
+    rank: "32/726 件"
 links:
   - name: "論文"
     url: "https://www.anlp.jp/proceedings/annual_meeting/2025/#B10-1"
+  - name: "委員特別賞"
+    url: "https://anlp.jp/nlp2025/award.html"
 ---
