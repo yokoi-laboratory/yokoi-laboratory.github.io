@@ -22,4 +22,4 @@ header:
   </ol>
 </div>
 
--> [Publications](/publications/#books)
+-> [Publications]({{ '/publications/#books' | relative_url }})

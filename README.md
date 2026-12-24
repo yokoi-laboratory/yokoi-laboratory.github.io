@@ -14,6 +14,7 @@
     - `collections/_members` 内: メンバー情報
     - `_pages` 内: Research, Publications, Join Us などのメインページのフォーマット
     - 画像を埋め込む場合は、履歴に残らないようにラボのGyazoを利用する。
+    - サイト内のページへのリンクは `[Members](/members/)` ではなく `[Members]({{ '/members/' | relative_url }})` と書く（直書きするとプレビューから本番のページに飛んでしまう）。
 1. 新しいブランチにコミットする
     - `Commit changes` ボタンをクリックする
     - Commit message を埋める (任意)
@@ -34,7 +35,7 @@
         - 修正方法がわからない場合は他の人に気軽に相談する
 1. レビューが済んだら `Squash and merge` で公開処理を開始する
 
-AI コーディング agent（Claude Code・Codex・GitHub Copilot 等）で編集する場合の注意点（本番の Sass が古い Ruby Sass であること、見た目の確認方法など）は [AGENTS.md](AGENTS.md) にまとめています。
+AI コーディング agent（Claude Code・Codex・GitHub Copilot 等）で編集する場合の注意点（本番の Sass が古い Ruby Sass であること、サイト内リンクの書き方、見た目の確認方法など）は [AGENTS.md](AGENTS.md) にまとめています。
 
 　　初心者向け Webページ更新マニュアルはこちら  
 　　<https://app.notion.com/p/yokoi-lab/Web-news-blog-3b18436103218041b001e4e87a55b508?source=copy_link>  

@@ -25,4 +25,4 @@ header:
 
 </div>
 
--> [Publications](/publications/#international-conferences)
+-> [Publications]({{ '/publications/#international-conferences' | relative_url }})
