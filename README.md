@@ -114,7 +114,7 @@ AI コーディング agent（Claude Code・Codex・GitHub Copilot 等）で編�
 ## Awards の追加
 
 Publications の Awards には、すべての collection から `awards` が空でない記事を集め、
-`date` の新しい順に表示します。既存の論文などは、その記事の `awards` に追加するだけで反映されます。
+受賞年月（`year_month`。1 つの記事に複数の受賞があれば、一覧に出すもののうち最も新しいもの）の新しい順に表示します。同じ年月の中では記事の `date` の新しい順で、`date` の無い記事はその年月の末尾に並びます。既存の論文などは、その記事の `awards` に追加するだけで反映されます。
 同じ受賞を専用 collection にも登録すると重複するので、どちらか一方に記載してください。
 
 論文や講演に紐づかない受賞は `collections/_awards/` に Markdown ファイルを追加します。
@@ -158,7 +158,6 @@ awards:
 ```
 
 この指定は賞ごとに適用されるため、同じ論文の別の賞は引き続き掲載できます。
-`date` を省略した既存記事は Jekyll がファイル名などから決める日付で並びます。
 
 ## Local development
 
