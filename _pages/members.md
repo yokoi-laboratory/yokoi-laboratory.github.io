@@ -19,7 +19,7 @@ header:
   {% if member.end_year == nil or member.end_year == "" %}
     <div class="member_card">
       {% if member.image %}
-      <div class="member_image" style="background-image: url('{{ member.image | relative_url }}');"></div>
+      <div class="member_image" style="background-image: url('{{ member.image | relative_url }}');{% if member.image_zoom %} background-size: {{ member.image_zoom | escape }};{% endif %}{% if member.image_position %} background-position: {{ member.image_position | escape }};{% endif %}"></div>
       {% else %}
       <div class="member_image" style="background-image: url({{ '/assets/img/members/default.svg' | relative_url }});"></div>
       {% endif %}
