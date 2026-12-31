@@ -7,8 +7,8 @@ last_name_ja: 玉川
 email: misaki.tamagawa at ninjal.ac.jp
 website: https://researchmap.jp/m-tamagawa?lang=ja
 image: https://i.gyazo.com/bcb85f76f92296a50bd381090b025a8d.jpg
-image_zoom: 146%
-image_position: 57% 14%
+image_zoom: 124%
+image_position: 60% 3%
 positions: 
   - "Research Support Staff (技術補佐員)"
 main_position: 明治大学大学院, 修士課程学生
