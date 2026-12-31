@@ -6,6 +6,8 @@ first_name_ja: 薫野
 last_name_ja: 佐藤
 email: yukino.sato at ninjal.ac.jp
 image: https://i.gyazo.com/faf559bc7d701f27dd1467bd715352ab.jpg
+image_zoom: 134%
+image_position: 76% 44%
 positions: 
   - "Research Support Staff (技術補佐員)"
 main_position: 総合研究大学院大学, 修士課程学生
